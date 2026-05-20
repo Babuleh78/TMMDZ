@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+id btnReset
+id controlPanel
+id heatmapView
+id previewView
+id sliderThreshold
+id tvThreshold
+layout activity_main
+style Theme.GazeTracker
